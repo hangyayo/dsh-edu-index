@@ -17,7 +17,7 @@
 2. 在 DSH 里：**插件 → 发现 → 添加索引源**，填：
 
    ```
-   https://<你的用户名>.github.io/dsh-edu-index/index.json
+   https://hangyayo.github.io/dsh-edu-index/index.json
    ```
 
 3. 之后「发现」页的索引下拉菜单里选这个源，就能按四类浏览、搜索、安装。
