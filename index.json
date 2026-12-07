@@ -33,6 +33,24 @@
           "en": "Study and review",
           "zh": "学习与复习"
         }
+      },
+      "slides": {
+        "title": {
+          "en": "Slides and presentations",
+          "zh": "演示文稿与 PPT"
+        }
+      },
+      "visuals": {
+        "title": {
+          "en": "Charts and diagrams",
+          "zh": "图表与绘图"
+        }
+      },
+      "classroom": {
+        "title": {
+          "en": "Classroom interaction",
+          "zh": "课堂互动"
+        }
       }
     }
   },
@@ -1202,6 +1220,681 @@
           },
           "engines": {
             "dsh": ">=0.2.0-rc.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-ppt",
+      "title": "dsh-ppt",
+      "description": "DeepSeek Harness 大师级演示文稿引擎与 16:9 胶片灯箱工作台：支持 1:1 套用公司固定模板（保留 PowerPoint 母版视图可编辑原生 slideMaster + 自动安全区与深浅对比度适配）、41 种双端原生可编辑图谱、三模权威深研与 SLOP-01..15 自修、企业品牌宪章锁、24 主题 / 20 范本、整卡联动动效与逆向 Office/QA/双语包导出，一键交付离线 HTML + PPTX。",
+      "homepage": "https://github.com/STARDUSTLC666/dsh-ppt#readme",
+      "repository": {
+        "url": "https://github.com/STARDUSTLC666/dsh-ppt"
+      },
+      "metadata": {
+        "category": "slides",
+        "keywords": [
+          "dsh",
+          "deepseek-harness",
+          "dsh-plugin",
+          "plugin",
+          "skills",
+          "ppt",
+          "pptx",
+          "presentation",
+          "slides",
+          "html",
+          "deepseek",
+          "ai-agent",
+          "pptx-generator",
+          "slide-master",
+          "corporate-template",
+          "演示文稿",
+          "幻灯片",
+          "企业模板",
+          "母版",
+          "设计",
+          "视觉",
+          "media",
+          "vision",
+          "编辑推荐",
+          "精选",
+          "editor's picks"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.1.5",
+          "publishTimestamp": 1796273912,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.3"
+          }
+        },
+        {
+          "version": "0.17.0",
+          "publishTimestamp": 1792929963,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-ppt-maker",
+      "title": "OMSociety/dsh-ppt-maker",
+      "description": {
+        "en": "AI PowerPoint (PPT/PPTX) maker: twelve ppt_* tools create, redesign, edit, quality-check and export presentation slides as editable .pptx or PDF, import and…",
+        "zh": "PPT 制作插件（PowerPoint / 幻灯片 / 演示文稿）：十二个 ppt_* 工具创建、美化改稿、质检并导出可编辑的 .pptx 与 PDF，可导入或修改已有 PPT，内置 30 套设计系统与右侧栏可视化工作台，用于汇报、答辩、路演与课件。"
+      },
+      "homepage": "https://awesome-dsh-plugin.com/p/OMSociety/dsh-ppt-maker/",
+      "repository": {
+        "url": "https://github.com/OMSociety/dsh-ppt-maker"
+      },
+      "metadata": {
+        "category": "slides"
+      },
+      "versions": [
+        {
+          "version": "2.1.0",
+          "publishTimestamp": 1795554466,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "*"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-slidestudio",
+      "title": "aa2246740/dsh-slidestudio#dsh-slidestudio",
+      "description": {
+        "en": "Creates and edits presentations in DeepSeek Harness and exports editable PPTX files.",
+        "zh": "在 DeepSeek Harness 中生成和编辑演示文稿，并导出可编辑的 PPTX 文件。"
+      },
+      "homepage": "https://awesome-dsh-plugin.com/p/aa2246740/dsh-slidestudio--dsh-slidestudio/",
+      "repository": {
+        "url": "https://github.com/aa2246740/dsh-slidestudio",
+        "directory": "dsh-slidestudio"
+      },
+      "metadata": {
+        "category": "slides"
+      },
+      "versions": [
+        {
+          "version": "0.3.5",
+          "publishTimestamp": 1796040390,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-pptx-builder",
+      "title": "ZhdanovDmitriy/dsh-pptx-builder",
+      "description": {
+        "en": "PowerPoint deck builder for DeepSeek Harness: pastel palettes, ten slide templates, web images, Python-drawn charts, highlighted code cards, LaTeX formulas…",
+        "zh": "面向 DeepSeek Harness 的 PowerPoint 演示文稿生成器：柔和色板、十种幻灯片模板、网络图片、Python 绘制的图表、高亮代码卡片、无需安装 TeX 的 LaTeX 公式（矩阵、积分、带上下限的求和）以及 Presentations 智能体模式。"
+      },
+      "homepage": "https://awesome-dsh-plugin.com/p/ZhdanovDmitriy/dsh-pptx-builder/",
+      "repository": {
+        "url": "https://github.com/ZhdanovDmitriy/dsh-pptx-builder"
+      },
+      "metadata": {
+        "category": "slides"
+      },
+      "versions": [
+        {
+          "version": "1.1.0",
+          "publishTimestamp": 1792706256,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {}
+        }
+      ]
+    },
+    {
+      "name": "dsh-slides",
+      "title": {
+        "en": "Slides",
+        "zh": "Slides（演示文稿）"
+      },
+      "description": {
+        "en": "★ 0 │ Give the agent a make_slides tool that writes a self-contained HTML deck with speaker notes, which presents offline and prints to PDF, plus an optional editable PPTX.",
+        "zh": "★ 0 │ 提供 make_slides 工具，生成可离线放映、带演讲备注并可打印为 PDF 的单文件 HTML 演示稿，也可导出可编辑的 PPTX。"
+      },
+      "homepage": "https://ai4scholar.net?src=dsh_slides",
+      "repository": {
+        "url": "https://github.com/literaf/dsh-slides"
+      },
+      "metadata": {
+        "category": "slides",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "dsh",
+          "slides",
+          "presentation",
+          "deck",
+          "html-slides"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1794549924,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.6"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@eduwork/dsh-knowledge-studio",
+      "title": "ECNU/EduWork#dsh-knowledge-studio",
+      "description": {
+        "en": "A workspace-based Studio for source-grounded reports, slides, tables, mind maps, quizzes, flashcards, audio and video, using DSH models and shared artifact…",
+        "zh": "基于工作区资料的 Studio，复用 DSH 模型与共享成果服务，制作报告、演示文稿、表格、思维导图、测验、闪卡及音视频。Office 生成需 Python 3.12+ 及相关依赖，并配置 DSH_OFFICE_PYTHON；媒体渲染需 Chromium；本地语音转写另需 whisper.cpp 和模型。"
+      },
+      "homepage": "https://awesome-dsh-plugin.com/p/ECNU/EduWork--packages-dsh-knowledge-studio/",
+      "repository": {
+        "url": "https://github.com/ECNU/EduWork",
+        "directory": "packages/dsh-knowledge-studio"
+      },
+      "metadata": {
+        "category": "slides"
+      },
+      "versions": [
+        {
+          "version": "0.6.5",
+          "publishTimestamp": 1794469881,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {}
+        }
+      ]
+    },
+    {
+      "name": "@changfenhuang/dsh-genui",
+      "title": {
+        "en": "GenUI",
+        "zh": "GenUI 交互界面"
+      },
+      "description": {
+        "en": "Render interactive UI in assistant replies, including charts, forms, quizzes, Mermaid and 3D scenes.",
+        "zh": "在助手回复中渲染交互界面，支持图表、表单、测验、Mermaid 和 3D 场景。"
+      },
+      "homepage": "https://github.com/omdsh-dev/dsh-genui",
+      "repository": {
+        "url": "https://github.com/omdsh-dev/dsh-genui"
+      },
+      "metadata": {
+        "category": "visuals",
+        "keywords": [
+          "dsh",
+          "deepseek-harness",
+          "generative-ui",
+          "plugin",
+          "ui",
+          "交互界面",
+          "图表",
+          "表单",
+          "生成式界面",
+          "GenUI",
+          "界面体验",
+          "界面增强",
+          "user interface",
+          "编辑推荐",
+          "精选",
+          "editor's picks"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.17.0",
+          "publishTimestamp": 1795320758,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": "^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-alpha.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-genui-a2ui",
+      "title": {
+        "en": "A2UI generative UI",
+        "zh-cn": "A2UI 生成式交互界面",
+        "zh": "A2UI 生成式交互界面"
+      },
+      "description": {
+        "en": "Powered by Google A2UI 1.0, stream 64 native interactive components, 26 chart types, service topologies, ProTables, Mermaid diagrams, 0ms simulators, and approval gates directly inside DeepSeek Harness chats. Enabled automatically after install; toggle anytime via the A2UI button or /a2ui off.",
+        "zh-cn": "基于 Google A2UI 1.0 标准，让 DeepSeek Harness 在对话中直接生成 64 种原生交互组件、26 类动态图表、服务拓扑、ProTable、Mermaid 架构图、0ms 实时测算台与高危变更确认单。安装后自动启用，可通过输入框左下方 A2UI 按钮或 /a2ui off 随时切换。",
+        "zh": "基于 Google A2UI 1.0 标准，让 DeepSeek Harness 在对话中直接生成 64 种原生交互组件、26 类动态图表、服务拓扑、ProTable、Mermaid 架构图、0ms 实时测算台与高危变更确认单。安装后自动启用，可通过输入框左下方 A2UI 按钮或 /a2ui off 随时切换。"
+      },
+      "homepage": "https://github.com/Geekhyt/dsh-genui-a2ui#readme",
+      "repository": {
+        "url": "https://github.com/Geekhyt/dsh-genui-a2ui"
+      },
+      "metadata": {
+        "category": "visuals",
+        "keywords": [
+          "deepseek",
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "cordis",
+          "a2ui",
+          "generative-ui",
+          "genui",
+          "agent-ui",
+          "agentic-ai",
+          "ai-agents",
+          "llm",
+          "human-in-the-loop",
+          "typescript",
+          "react",
+          "echarts",
+          "mermaid",
+          "data-visualization",
+          "界面体验",
+          "界面增强",
+          "user interface"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.5.17",
+          "publishTimestamp": 1796364214,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@tt-a1i/archify-dsh",
+      "title": "tt-a1i/archify#integrations/deepseek-harness",
+      "description": {
+        "en": "Generate validated, self-contained interactive architecture, workflow, sequence, data-flow, and lifecycle diagrams from repositories or system descriptions.",
+        "zh": "从仓库或系统描述生成经过校验的自包含交互式架构图、流程图、时序图、数据流图和生命周期图。"
+      },
+      "homepage": "https://awesome-dsh-plugin.com/p/tt-a1i/archify--integrations-deepseek-harness/",
+      "repository": {
+        "url": "https://github.com/tt-a1i/archify",
+        "directory": "integrations/deepseek-harness"
+      },
+      "metadata": {
+        "category": "visuals"
+      },
+      "versions": [
+        {
+          "version": "1.2.0",
+          "publishTimestamp": 1795400050,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {}
+        }
+      ]
+    },
+    {
+      "name": "dsh-inkmap",
+      "title": {
+        "en": "Markdown Mindmap · Inkmap",
+        "zh": "Markdown 思维导图 · Inkmap"
+      },
+      "description": {
+        "en": "Turn long, messy AI Markdown (.md) into a clear, editable mind map & visual Mermaid flowchart in the right sidebar, with clipboard screenshot paste (.assets/) and live file sync.",
+        "zh": "把 AI 生成的冗长复杂 Markdown 秒变条理清晰的可编辑思维导图与可视化 Mermaid 流程图，支持剪贴板截图粘贴落盘 (.assets/) 并逐字节写回源文件。"
+      },
+      "homepage": "https://zhiyuanv.com/software.html",
+      "repository": {
+        "url": "https://github.com/zhiyuanvision-lang/InkMap",
+        "directory": "packages/harness"
+      },
+      "metadata": {
+        "category": "visuals",
+        "keywords": [
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "dsh-bundle",
+          "inkmap",
+          "mindmap",
+          "mind-map",
+          "mind map",
+          "markmap",
+          "mermaid",
+          "markdown",
+          "paste-image",
+          "markdown-image",
+          "outline",
+          "flowchart",
+          "diagram",
+          "xmind",
+          "brainstorm",
+          "katex",
+          "latex",
+          "思维导图",
+          "脑图",
+          "大纲",
+          "流程图",
+          "架构图",
+          "组织结构图",
+          "鱼骨图",
+          "时间轴",
+          "知识库",
+          "贴图",
+          "截图粘贴",
+          "笔记",
+          "双向同步",
+          "可视化",
+          "设计",
+          "视觉",
+          "media",
+          "vision"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.3.32",
+          "publishTimestamp": 1796564856,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <1.0.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-md-studio",
+      "title": "dsh-md-studio",
+      "description": "Markdown renderer for DeepSeek Harness — 完整的 Markdown 渲染插件：DSH 右侧文件预览 + 对话消息双场景，支持 GFM 表格/任务列表/脚注/代码高亮、Mermaid 流程图、手写 SVG 架构图（mds-diagram）、KaTeX 数学公式，渲染引擎随包内置完全离线。 / Markdown renderer plugin for DeepSeek Harness — complete Markdown rendering for right-sidebar file preview + in-chat messages: GFM tables/task lists/footnotes/code highlighting, Mermaid diagrams, hand-written SVG architecture diagrams (mds-diagram), KaTeX math. Bundled rendering engine, fully offline.",
+      "homepage": "https://github.com/BioAIEvolu/dsh-md-studio#readme",
+      "repository": {
+        "url": "https://github.com/BioAIEvolu/dsh-md-studio"
+      },
+      "metadata": {
+        "category": "visuals",
+        "keywords": [
+          "markdown",
+          "markdown-renderer",
+          "markdown-preview",
+          "markdown-editor",
+          "md",
+          "mdx",
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "preview",
+          "mermaid",
+          "diagram",
+          "flowchart",
+          "svg",
+          "svg-diagram",
+          "chart",
+          "katex",
+          "math",
+          "syntax-highlighting",
+          "code-highlight",
+          "gfm",
+          "table",
+          "footnote",
+          "offline",
+          "界面体验",
+          "界面增强",
+          "user interface"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.3.16",
+          "publishTimestamp": 1796460423,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+          }
+        },
+        {
+          "version": "1.3.10",
+          "publishTimestamp": 1795174275,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-smart-charts",
+      "title": "dsh-smart-charts",
+      "description": "Smart Charts skill for DeepSeek Harness — generates interactive ECharts visualizations from CSV/Excel/JSON data.",
+      "repository": {
+        "url": "https://github.com/hherosoul/dsh-smart-charts"
+      },
+      "metadata": {
+        "category": "visuals",
+        "keywords": [
+          "deepseek-harness",
+          "dsh-plugin",
+          "cordis",
+          "skill",
+          "echarts",
+          "charts",
+          "visualization",
+          "设计",
+          "视觉",
+          "media",
+          "vision"
+        ]
+      },
+      "versions": [
+        {
+          "version": "8.4.1",
+          "publishTimestamp": 1790723969,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/hherosoul/dsh-smart-charts",
+            "commit": "0595787f346e53c81d617ce3f86888ebbd58b5d8"
+          },
+          "engines": {
+            "dsh": "^0.2.0-rc.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-physics-lab",
+      "title": "novick1212/dsh-physics-lab",
+      "description": {
+        "en": "Interactive physics lab in the DSH sidebar — 24 parameter-driven animations (mechanics, electromagnetism, optics, thermodynamics) grouped by grade, each with a…",
+        "zh": "DSH 侧栏里的高中物理动态仿真实验室：24 个可调参数的互动模型（力学 / 电磁 / 光学 / 热学），按高一高二高三分组；每个模型配知识点讲解与跟随动画的分步解说、出题判分，其中 4 个电磁学模型支持拖动旋转的 3D 视角。纯客户端，解析式本地计算，不调模型、不联网、不上报数据。"
+      },
+      "homepage": "https://awesome-dsh-plugin.com/p/novick1212/dsh-physics-lab/",
+      "repository": {
+        "url": "https://github.com/novick1212/dsh-physics-lab"
+      },
+      "metadata": {
+        "category": "classroom"
+      },
+      "versions": [
+        {
+          "version": "0.7.1",
+          "publishTimestamp": 1793783068,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 || >=0.2.1-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-telleru",
+      "title": {
+        "en": "TellerU",
+        "zh": "TellerU"
+      },
+      "description": {
+        "en": "Type /telleru in any conversation and TellerU's AI tutor teaches it on a whiteboard in the right sidebar.",
+        "zh": "在任何对话里输入 /telleru，TellerU 的 AI 老师在右侧白板边写边讲。"
+      },
+      "homepage": "https://github.com/kookoolive/dsh-plugin-telleru#readme",
+      "repository": {
+        "url": "https://github.com/kookoolive/dsh-plugin-telleru"
+      },
+      "metadata": {
+        "category": "classroom",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "telleru",
+          "whiteboard",
+          "learning",
+          "设计",
+          "视觉",
+          "media",
+          "vision"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.3.3",
+          "publishTimestamp": 1794468190,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-aha-tutor",
+      "title": {
+        "en": "Aha · AI tutor",
+        "zh": "开窍 · AI 私人老师"
+      },
+      "description": {
+        "en": "Say what you want to learn or drop in a textbook: Aha gets to know you, builds a course around you and teaches it on a narrated handwriting whiteboard, with quick checks, adaptive mastery, cheat sheets, flashcards, a study plan and explainer shorts.",
+        "zh": "说出想学什么，或丢进一本教材：先了解你，再为你定制一门课，在手写白板上边写边讲。随堂小测、掌握度自适应、速查表、闪卡、学习计划和讲解短片，一应俱全。"
+      },
+      "homepage": "https://github.com/BaronCyrus/dsh-aha-tutor#readme",
+      "repository": {
+        "url": "https://github.com/BaronCyrus/dsh-aha-tutor"
+      },
+      "metadata": {
+        "category": "classroom",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "ai-tutor",
+          "education",
+          "whiteboard",
+          "course",
+          "learning",
+          "flashcards",
+          "spaced-repetition",
+          "tts",
+          "知识",
+          "研究",
+          "research"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.18.0",
+          "publishTimestamp": 1796487161,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/BaronCyrus/dsh-aha-tutor",
+            "commit": "551cd4d9235ec829ddce8e4be5d6a2db52efef0b"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.1 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-moki-canvas",
+      "title": {
+        "en": "MOKI Canvas",
+        "zh": "MOKI 白板"
+      },
+      "description": {
+        "en": "A local-first infinite canvas for DSH, with mind maps, media, and two-way AI collaboration.",
+        "zh": "在右侧面板里运行 MOKI 无限白板，并让 Agent 读取和编辑白板内容与画布选区。"
+      },
+      "homepage": "https://github.com/JKZeng-cell/moki-canvas-for-dsh#readme",
+      "repository": {
+        "url": "https://github.com/JKZeng-cell/moki-canvas-for-dsh"
+      },
+      "metadata": {
+        "category": "classroom",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "moki",
+          "canvas",
+          "whiteboard",
+          "mind-map",
+          "local-first",
+          "ai-collaboration",
+          "设计",
+          "视觉",
+          "media",
+          "vision"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.8.1",
+          "publishTimestamp": 1794478003,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/JKZeng-cell/moki-canvas-for-dsh",
+            "commit": "912e38bbb103777dd0b87e548356eeae4d313a4a"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
           }
         }
       ]
