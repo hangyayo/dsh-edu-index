@@ -1,0 +1,40 @@
+{
+  "literature": [
+    "sanmu-skills",
+    "dsh-mimir",
+    "dsh-ai4scholar",
+    "@eduwork/dsh-literature",
+    "dsh-zotero",
+    "dsh-plugin-zotero",
+    "dsh-zotero-local",
+    "@ggboy123/dsh-paper-reader",
+    "dsh-paper-workbench",
+    "dsh-research-skills",
+    "dsh-academic-research-skills",
+    "dsh-reference-checker",
+    "dsh-cite",
+    "dsh-lit-search",
+    "dsh-research-desk",
+    "dsh-knowledgepalace",
+    "dsh-cnki-agent"
+  ],
+  "writing": [
+    "dsh-researchzy-manuscript",
+    "lunheng-article-pipeline"
+  ],
+  "teaching": [
+    "dsh-interactive-courseware",
+    "@ericwang1358/dsh-daily-flashcard",
+    "dsh-course-studio",
+    "dsh-plugin-education",
+    "dsh-craft-your-textbook",
+    "dsh-zju-lecture-note"
+  ],
+  "learning": [
+    "@yunmiao/studymate",
+    "bloomtutor-dsh",
+    "dsh-quiz-tutorial",
+    "dsh-plugin-lookatstudy",
+    "dsh-ai-courses"
+  ]
+}

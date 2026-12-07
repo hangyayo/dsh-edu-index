@@ -1,0 +1,13 @@
+{
+  "name": "dsh-edu-index",
+  "private": true,
+  "type": "module",
+  "description": "Curated DeepSeek Harness plugin index for university teaching and research.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate.mjs"
+  },
+  "devDependencies": {
+    "@deepseek-ai/dsh-plugin-market-index": "0.2.2-rc.5"
+  }
+}

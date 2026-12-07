@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-12-07T06:34:04.384Z",
+  "sources": [
+    {
+      "url": "https://dsh-market-pro.com/index.json",
+      "title": {
+        "en": "dsh-market-pro.com",
+        "zh": "DSH Market Pro"
+      },
+      "plugins": 2831
+    },
+    {
+      "url": "https://dshmarket.com/index.json",
+      "title": {
+        "en": "Awesome DSH Plugin",
+        "zh": "Awesome DSH Plugin 插件精选"
+      },
+      "plugins": 7739
+    },
+    {
+      "url": "https://polang233.github.io/dsh-plugin-index/index.json",
+      "title": {
+        "en": "Open Plugin Market",
+        "zh": "开放插件市场"
+      },
+      "plugins": 1615
+    }
+  ],
+  "selected": 30,
+  "missing": []
+}

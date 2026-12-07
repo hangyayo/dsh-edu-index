@@ -1,0 +1,1210 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Teaching and research picks",
+    "zh": "教学科研精选"
+  },
+  "description": {
+    "en": "A small curated selection of DeepSeek Harness plugins for university teaching and research: literature search and reference management, paper writing and reviewing, course preparation, and study tools. Entries are copied from community indexes together with the install source those indexes declared.",
+    "zh": "面向高校教学与科研的 DeepSeek Harness 插件精选：文献检索与文献管理、论文写作与审阅、备课与课件、学习与复习。条目连同安装来源一起取自社区索引。"
+  },
+  "metadata": {
+    "categories": {
+      "literature": {
+        "title": {
+          "en": "Literature and reference management",
+          "zh": "文献检索与管理"
+        }
+      },
+      "writing": {
+        "title": {
+          "en": "Paper writing and review",
+          "zh": "论文写作与审阅"
+        }
+      },
+      "teaching": {
+        "title": {
+          "en": "Teaching and course preparation",
+          "zh": "教学与备课"
+        }
+      },
+      "learning": {
+        "title": {
+          "en": "Study and review",
+          "zh": "学习与复习"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "sanmu-skills",
+      "title": {
+        "en": "Sanmu Paper Search",
+        "zh": "三木文献检索"
+      },
+      "description": {
+        "en": "Search papers, explore citations, organize Zotero collections and convert academic documents in the native Harness sidebar. Includes all three Sanmu skills and the shared research tools.",
+        "zh": "在 Harness 原生侧栏检索文献、探索引文关系、整理 Zotero 文库并解析学术文档，包含三木的三个完整技能与共享科研工具。"
+      },
+      "homepage": "https://github.com/luffysolution-svg/sanmu-skills",
+      "repository": {
+        "url": "https://github.com/luffysolution-svg/sanmu-skills"
+      },
+      "metadata": {
+        "category": "literature",
+        "keywords": [
+          "pi-package",
+          "agent-skills",
+          "mcp",
+          "research",
+          "dsh-bundle",
+          "literature",
+          "知识",
+          "研究"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.10.4",
+          "publishTimestamp": 1794822588,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/luffysolution-svg/sanmu-skills",
+            "commit": "51efa09a1643715f8505320e4928c993c8dbcf52"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-mimir",
+      "title": {
+        "en": "Mimir",
+        "zh": "Mimir 学术研究助手"
+      },
+      "description": {
+        "en": "Research-assistant plugin suite (literature search, research wiki, LaTeX compile, independent subagent review) for the DeepSeek Harness",
+        "zh": "提供文献检索、研究 Wiki、LaTeX 编译与独立子 Agent 审阅工具。"
+      },
+      "repository": {
+        "url": "https://github.com/1692775560/dsh-Mimir-Academic-research",
+        "directory": "packages/mimir"
+      },
+      "metadata": {
+        "category": "literature",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "research",
+          "arxiv",
+          "latex",
+          "zotero",
+          "literature",
+          "experiment-tracking",
+          "学术研究",
+          "论文检索",
+          "文献",
+          "LaTeX",
+          "阅读论文",
+          "论文阅读",
+          "查找论文",
+          "文献研究",
+          "知识",
+          "研究",
+          "编辑推荐",
+          "精选",
+          "editor's picks"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.24.2",
+          "publishTimestamp": 1796216141,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-ai4scholar",
+      "title": {
+        "en": "dsh-ai4scholar",
+        "zh": "dsh-ai4scholar"
+      },
+      "description": {
+        "en": "43 research tools with natural-language slash commands, paper and author search, Google Patents, full texts, references and scientific figures. Powered by ai4scholar.net.",
+        "zh": "43 个科研工具，支持自然语言斜杠命令、论文与学者检索、Google Patents 专利、全文精读、引用和科研配图。由 ai4scholar.net 提供。"
+      },
+      "homepage": "https://ai4scholar.net?src=dsh_ai4scholar",
+      "repository": {
+        "url": "https://github.com/literaf/dsh-ai4scholar"
+      },
+      "metadata": {
+        "category": "literature",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "dsh",
+          "ai4scholar",
+          "academic",
+          "literature",
+          "paper-search",
+          "semantic-scholar",
+          "pubmed",
+          "google-scholar",
+          "arxiv",
+          "biorxiv",
+          "medrxiv",
+          "doi",
+          "auto-cite",
+          "scientific-figures",
+          "citation-graph",
+          "google-patents",
+          "author-search",
+          "知识",
+          "研究",
+          "research",
+          "编辑推荐",
+          "精选",
+          "editor's picks"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.8.1",
+          "publishTimestamp": 1796569887,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.1-rc.2 || >=0.2.2-rc.5"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@eduwork/dsh-literature",
+      "title": "ECNU/EduWork#dsh-literature",
+      "description": {
+        "en": "DBLP and arXiv literature search, BibTeX retrieval and full-text acquisition with session-owned background jobs; an EduWork-maintained fork of…",
+        "zh": "检索 DBLP 与 arXiv 文献、获取 BibTeX 和全文，支持归属当前会话的后台任务；由 EduWork 接续维护的 SihanLv/dsh-literature 分支。"
+      },
+      "homepage": "https://awesome-dsh-plugin.com/p/ECNU/EduWork--packages-dsh-literature/",
+      "repository": {
+        "url": "https://github.com/ECNU/EduWork",
+        "directory": "packages/dsh-literature"
+      },
+      "metadata": {
+        "category": "literature"
+      },
+      "versions": [
+        {
+          "version": "0.1.7",
+          "publishTimestamp": 1794674660,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {}
+        }
+      ]
+    },
+    {
+      "name": "dsh-zotero",
+      "title": "Vncntvx/dsh-zotero",
+      "description": {
+        "en": "DeepSeek Harness plugin for Zotero. Find and read papers with an AI agent, check sources in the Literature Trail, and browse and cite in the Literature Panel.…",
+        "zh": "连接本地 Zotero 文献库的 DeepSeek Harness 插件。在对话中让 Agent 检索和研读文献，在文献轨迹中核对原文出处，在文献面板中浏览文库和复制引用。与 kuangdang123/dsh-zotero 同名（dsh-zotero），同一 profile 只能二选一。"
+      },
+      "homepage": "https://awesome-dsh-plugin.com/p/Vncntvx/dsh-zotero/",
+      "repository": {
+        "url": "https://github.com/Vncntvx/dsh-zotero"
+      },
+      "metadata": {
+        "category": "literature"
+      },
+      "versions": [
+        {
+          "version": "1.5.0",
+          "publishTimestamp": 1795332481,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-zotero",
+      "title": {
+        "en": "Zotero Library",
+        "zh": "Zotero 文献库"
+      },
+      "description": {
+        "en": "Bring your Zotero library into DSH: browse collections and tags, read PDFs with highlights in the side panel, cite items, notes and excerpts into the chat, and let AI search, organize and import your references.",
+        "zh": "把 Zotero 文献库接入 DSH：按分类与标签浏览文库、在右侧栏精读 PDF 与标注，把条目、笔记和划词摘录作为引用胶囊带进对话，并让 AI 帮你检索、整理与导入文献。"
+      },
+      "homepage": "https://github.com/peijiping/dsh-plugin-zotero#readme",
+      "repository": {
+        "url": "https://github.com/peijiping/dsh-plugin-zotero"
+      },
+      "metadata": {
+        "category": "literature",
+        "keywords": [
+          "dsh",
+          "deepseek",
+          "harness",
+          "dsh-plugin",
+          "zotero",
+          "cordis",
+          "mcp",
+          "集成",
+          "分享",
+          "integration",
+          "编辑推荐",
+          "精选",
+          "editor's picks"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.8.9",
+          "publishTimestamp": 1796440623,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.1.3",
+          "publishTimestamp": 1792982417,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-zotero-local",
+      "title": "dsh-zotero-local",
+      "description": "Zotero tools for DeepSeek Harness via the Zotero local API: search your library, read metadata and PDF full text, retrieve query-relevant passages with page anchors, read PDF annotations, export BibTeX/RIS/CSL JSON citations, get one-shot item digests, and write back notes / PDF highlights (reads need no key; writes need one-time local authorization).",
+      "repository": {
+        "url": "https://github.com/Hongcheng-LI/dsh-zotero"
+      },
+      "metadata": {
+        "category": "literature",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "dsh",
+          "zotero",
+          "reference-manager",
+          "research",
+          "集成",
+          "分享",
+          "integration"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.4.0",
+          "publishTimestamp": 1793837969,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Hongcheng-LI/dsh-zotero",
+            "commit": "49d1cc3c25e5389f1cdab23afc823a209d7f4180"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 || >=0.2.1-alpha.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@ggboy123/dsh-paper-reader",
+      "title": "@ggboy123/dsh-paper-reader",
+      "description": "DeepSeek Harness 插件：论文伴读工作台 — PDF 转录 / 检索 / 原生对话伴读 + 内置阅读器页面。",
+      "homepage": "https://github.com/GGboya/dsh-paper-reader#readme",
+      "repository": {
+        "url": "https://github.com/GGboya/dsh-paper-reader"
+      },
+      "metadata": {
+        "category": "literature",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "deepseek",
+          "pdf",
+          "pdf-reader",
+          "paper",
+          "paper-reading",
+          "research-paper",
+          "citation",
+          "reader",
+          "arxiv",
+          "ai-assistant",
+          "rag",
+          "translation",
+          "知识",
+          "研究",
+          "research",
+          "编辑推荐",
+          "精选",
+          "editor's picks"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.16.2",
+          "publishTimestamp": 1795745106,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-paper-workbench",
+      "title": "qianxi-00/dsh-paper-workbench",
+      "description": {
+        "en": "Read research PDFs with bilingual translation, native DSH conversations, and Obsidian notes.",
+        "zh": "提供论文 PDF 双语阅读、独立翻译、原生 DSH 会话联动与 Obsidian 笔记。"
+      },
+      "homepage": "https://awesome-dsh-plugin.com/p/qianxi-00/dsh-paper-workbench/",
+      "repository": {
+        "url": "https://github.com/qianxi-00/dsh-paper-workbench"
+      },
+      "metadata": {
+        "category": "literature"
+      },
+      "versions": [
+        {
+          "version": "1.2.0",
+          "publishTimestamp": 1795146697,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {}
+        }
+      ]
+    },
+    {
+      "name": "dsh-research-skills",
+      "title": "PerryLink/dsh-research-skills",
+      "description": {
+        "en": "Seven research SOP skills for DeepSeek Harness: literature review, citation audit, claim/evidence audit, manuscript preflight, reviewer response,…",
+        "zh": "面向 DeepSeek Harness 的七个科研 SOP 技能：文献综述、引文审计、论断/证据审计、稿件预检、审稿回复、可复现性审计与数据管理计划。"
+      },
+      "homepage": "https://awesome-dsh-plugin.com/p/PerryLink/dsh-research-skills/",
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-research-skills"
+      },
+      "metadata": {
+        "category": "literature"
+      },
+      "versions": [
+        {
+          "version": "0.1.2",
+          "publishTimestamp": 1795334957,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-academic-research-skills",
+      "title": {
+        "en": "Academic Research Skills",
+        "zh": "Academic Research Skills"
+      },
+      "description": {
+        "en": "★ 4 │ Research and writing skills with a five-role review team, citation tools and paper workflow checks. Uses a noncommercial license. The integrity checker requires Python.",
+        "zh": "★ 4 │ 提供文献检索、论文写作、五席同行评审、引用工具和论文流程检查。许可证限非商业使用，完整性检查需要 Python。"
+      },
+      "homepage": "https://github.com/TY-Cheng/dsh-academic-research-skills#readme",
+      "repository": {
+        "url": "https://github.com/TY-Cheng/dsh-academic-research-skills"
+      },
+      "metadata": {
+        "category": "literature",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "academic",
+          "research",
+          "deep-research",
+          "literature-review",
+          "systematic-review",
+          "paper-writing",
+          "peer-review",
+          "scholarly-publishing"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.4.6",
+          "publishTimestamp": 1795165313,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/TY-Cheng/dsh-academic-research-skills",
+            "commit": "994885e7c7c9ca40d55f034e60c37802e12cb4e3"
+          },
+          "engines": {}
+        }
+      ]
+    },
+    {
+      "name": "dsh-reference-checker",
+      "title": "dsh-reference-checker",
+      "description": "Reference verification for DeepSeek Harness (参考文献真实性检查器): the reference_checker model tool checks a paper's bibliography (.pdf/.bib/.tex/.txt/.md or pasted text) against Crossref, OpenAlex and arXiv, reports found/partial/not_found/error per entry, and emits corrected citations in the input's style (APA, GB/T 7714, IEEE, Vancouver, MLA, Chicago, Harvard, ACS, BibTeX).",
+      "homepage": "https://github.com/Yu-tao-Li/dsh-reference-checker#readme",
+      "repository": {
+        "url": "https://github.com/Yu-tao-Li/dsh-reference-checker"
+      },
+      "metadata": {
+        "category": "literature",
+        "keywords": [
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "cordis",
+          "plugin",
+          "references",
+          "refcheck",
+          "bibliography",
+          "verification",
+          "crossref",
+          "openalex",
+          "arxiv",
+          "知识",
+          "研究",
+          "research"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.1.1",
+          "publishTimestamp": 1793452986,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Yu-tao-Li/dsh-reference-checker",
+            "commit": "15e2bff9581e0efba169c9285852033df5b651f7"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-cite",
+      "title": "dsh-cite",
+      "description": "DeepSeek Harness 学术引文工作台与 6 个 AI 智能体工具：默认「文献引力星图」支持拖拽/指针锚点滚轮缩放、悬停关系提示、500 篇无重叠排布与悬浮 Zettelkasten 索引卡（1 键切排序列表），支持离线 DOI/BibTeX 拖放去重预览、Crossref 核查补全与双视图 1 键差异采用、全字段原子编辑、5 格式 14 类文献导出与 1 键复制，内置 13 套明亮风格 × 8 套字体。",
+      "homepage": "https://github.com/STARDUSTLC666/dsh-cite#readme",
+      "repository": {
+        "url": "https://github.com/STARDUSTLC666/dsh-cite"
+      },
+      "metadata": {
+        "category": "literature",
+        "keywords": [
+          "dsh",
+          "deepseek-harness",
+          "plugin",
+          "citation",
+          "crossref",
+          "gb-t-7714",
+          "apa",
+          "ieee",
+          "mla",
+          "chicago",
+          "dsh-plugin",
+          "deepseek",
+          "ai-agent",
+          "bibtex",
+          "doi",
+          "bibliography",
+          "reference-manager",
+          "zettelkasten",
+          "academic",
+          "research-tools",
+          "文献",
+          "引文",
+          "设计",
+          "视觉",
+          "media",
+          "vision"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.14.0",
+          "publishTimestamp": 1796215599,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.3"
+          }
+        },
+        {
+          "version": "0.6.1",
+          "publishTimestamp": 1792951364,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-lit-search",
+      "title": "Flan246/dsh-lit-search",
+      "description": {
+        "en": "Academic literature search and citation tools for DeepSeek Harness: paper search via Crossref and OpenAlex with no API key, related-works discovery, and…",
+        "zh": "为 DeepSeek Harness 提供的学术文献检索与引用工具：基于 Crossref 与 OpenAlex 检索论文（无需 API key），支持相关工作发现，并可按 GB/T 7714、APA 与 BibTeX 格式生成引用。"
+      },
+      "homepage": "https://awesome-dsh-plugin.com/p/Flan246/dsh-lit-search/",
+      "repository": {
+        "url": "https://github.com/Flan246/dsh-lit-search"
+      },
+      "metadata": {
+        "category": "literature"
+      },
+      "versions": [
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1791881669,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {}
+        }
+      ]
+    },
+    {
+      "name": "dsh-research-desk",
+      "title": "stallenlu/dsh-research-desk",
+      "description": {
+        "en": "Adds a research desk inside DSH: searches arXiv, Europe PMC and OpenAlex without an API key, keeps a paper library with full text, answers questions with…",
+        "zh": "在 DSH 内提供科研工作台：免密钥检索 arXiv、Europe PMC 与 OpenAlex，保存文献库与全文，提问时逐条比对原文校验引用，再生成选题假设与草稿，按五个视角产出多视角综述，在受限工作目录内运行用户提供的 Python 或 Node 脚本做验证计算，并把文献库导出为 Markdown、BibTeX…"
+      },
+      "homepage": "https://awesome-dsh-plugin.com/p/stallenlu/dsh-research-desk/",
+      "repository": {
+        "url": "https://github.com/stallenlu/dsh-research-desk"
+      },
+      "metadata": {
+        "category": "literature"
+      },
+      "versions": [
+        {
+          "version": "0.3.4",
+          "publishTimestamp": 1795168144,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-knowledgepalace",
+      "title": "wkqian06/dsh-knowledgepalace",
+      "description": {
+        "en": "Personal Academic Think Tank: Research papers are distilled into index cards, complete with verbatim quotes and page references. These feed into a knowledge…",
+        "zh": "个人学术智库：论文入库总结为卡片，带逐字引句与页码。派生知识图谱供模型推理，研究话题讨论与写作。"
+      },
+      "homepage": "https://awesome-dsh-plugin.com/p/wkqian06/dsh-knowledgepalace/",
+      "repository": {
+        "url": "https://github.com/wkqian06/dsh-knowledgepalace"
+      },
+      "metadata": {
+        "category": "literature"
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1795666412,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {}
+        }
+      ]
+    },
+    {
+      "name": "dsh-cnki-agent",
+      "title": {
+        "en": "CNKIAgent",
+        "zh": "CNKIAgent 知网论文助手"
+      },
+      "description": {
+        "en": "★ 4 │ Search CNKI, organize a literature library and prepare reading, research and writing plans. Live CNKI search needs dsh-browser-cdp and local Edge; falls back to the host web search when unavailable. Can read selected local documents and save reports. Requires DSH >=0.2.0-rc.2 <0.3.0-0.",
+        "zh": "★ 4 │ 检索知网、整理文献库，并生成精读、选题与分步写作计划。真实知网检索需另装 dsh-browser-cdp 和本机 Edge，不可用时回退宿主网页搜索；可读取指定本地文档并保存报告。需要 DSH >=0.2.0-rc.2 <0.3.0-0。"
+      },
+      "homepage": "https://github.com/Jerry113245/dsh-cnki-agent#readme",
+      "repository": {
+        "url": "https://github.com/Jerry113245/dsh-cnki-agent"
+      },
+      "metadata": {
+        "category": "literature",
+        "keywords": [
+          "dsh-plugin",
+          "cnki",
+          "知网",
+          "academic",
+          "literature-search",
+          "paper-writing",
+          "de-aigc"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.5.0",
+          "publishTimestamp": 1793551108,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Jerry113245/dsh-cnki-agent",
+            "commit": "ed91deb1f6c077778c2c43b153d211766c63d4e6"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-researchzy-manuscript",
+      "title": {
+        "en": "Researchzy Manuscript",
+        "zh": "Researchzy 论文写作"
+      },
+      "description": {
+        "en": "★ 22 │ Standalone skills to draft and revise manuscripts. No Researchzy account required.",
+        "zh": "★ 22 │ 用于撰写和修订论文的独立技能包，无需 Researchzy 账号。"
+      },
+      "homepage": "https://github.com/Researchzy/Researchzy-academic-skills/tree/main/plugins/researchzy-manuscript#readme",
+      "repository": {
+        "url": "https://github.com/Researchzy/Researchzy-academic-skills",
+        "directory": "plugins/researchzy-manuscript"
+      },
+      "metadata": {
+        "category": "writing",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "research",
+          "academic",
+          "manuscript",
+          "scientific-writing",
+          "figures",
+          "peer-review",
+          "reference-check",
+          "statistics",
+          "rebuttal",
+          "data-analysis",
+          "causal-inference",
+          "econometrics",
+          "latex",
+          "submission",
+          "slides",
+          "grants"
+        ]
+      },
+      "versions": [
+        {
+          "version": "2.4.0",
+          "publishTimestamp": 1796043874,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "lunheng-article-pipeline",
+      "title": {
+        "en": "Lunheng article pipeline",
+        "zh": "论衡长文流水线"
+      },
+      "description": {
+        "en": "Runs a nine-role long-form pipeline with human checkpoints, mechanical gates, and an evidence bundle.",
+        "zh": "九角色长文流水线：定题、检索、分析、写作、审计、终检，带人在环节点、机械门与可复核证据包。"
+      },
+      "homepage": "https://github.com/zuoyunlai/lunheng-article-pipeline-dsh#readme",
+      "repository": {
+        "url": "https://github.com/zuoyunlai/lunheng-article-pipeline-dsh"
+      },
+      "metadata": {
+        "category": "writing",
+        "keywords": [
+          "deepseek-harness",
+          "dsh",
+          "skill",
+          "bundle",
+          "article-pipeline",
+          "agent",
+          "论文流水线",
+          "多智能体",
+          "多 Agent",
+          "multi agent"
+        ]
+      },
+      "versions": [
+        {
+          "version": "19.27.24",
+          "publishTimestamp": 1796019377,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-interactive-courseware",
+      "title": {
+        "en": "Courseware Cinema",
+        "zh": "课件放映厅"
+      },
+      "description": {
+        "en": "Turn a lesson handout into a paged interactive courseware: agent creates via the bundled skill (blueprint -> pages -> player), tools handle mechanical checks, single-file packing and archiving. Sidebar workspace with overview, authoring, archive and live player preview.",
+        "zh": "把一节课的讲义做成翻页互动课件：agent 按技能三阶段创作（蓝图→页面→播放器），工具负责机械盘点、打包单文件与存证。侧栏工作台含概览、发起制作、课件档案（删除可恢复、内置真实范例）与真实播放器翻页预览。"
+      },
+      "repository": {
+        "url": "https://github.com/liangdabiao/dsh-interactive-courseware"
+      },
+      "metadata": {
+        "category": "teaching",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "设计",
+          "视觉",
+          "media",
+          "vision"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.2",
+          "publishTimestamp": 1795241810,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/liangdabiao/dsh-interactive-courseware",
+            "commit": "a1cdf7211761bdadc70786d8f0ccc28637350b20"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@ericwang1358/dsh-daily-flashcard",
+      "title": {
+        "en": "StudyHub",
+        "zh": "StudyHub"
+      },
+      "description": {
+        "en": "Turn your lecture slides into questions that each link back to their page, plus cross-discipline Interactive Companions, review books, mock exams, and FSRS-6 spaced review.",
+        "zh": "把老师的课件变成题，每道题都点得回原页；内置跨学科交互伴学页、复习全书、模拟卷与 FSRS-6 间隔复习。"
+      },
+      "homepage": "https://github.com/EricWang1358/dsh-web-studyhub#readme",
+      "repository": {
+        "url": "https://github.com/ericwang1358/dsh-web-studyhub"
+      },
+      "metadata": {
+        "category": "teaching",
+        "keywords": [
+          "studyhub",
+          "dsh-plugin",
+          "deepseek-harness",
+          "interactive-companions",
+          "spaced-repetition",
+          "flashcards",
+          "active-recall",
+          "quiz-generator",
+          "review-book",
+          "mock-exam",
+          "mathml",
+          "stem",
+          "exam-prep",
+          "transcription",
+          "local-first",
+          "知识",
+          "研究",
+          "research",
+          "编辑推荐",
+          "精选",
+          "editor's picks"
+        ]
+      },
+      "versions": [
+        {
+          "version": "5.6.5",
+          "publishTimestamp": 1796603124,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ericwang1358/dsh-web-studyhub",
+            "commit": "dbc69ffc129f6d71f85a1823bb6a52b7c217aaaa"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.3"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-course-studio",
+      "title": {
+        "en": "Course studio → Mathigon interactive textbook",
+        "zh": "课程工坊"
+      },
+      "description": {
+        "en": "Author high-quality interactive STEM courseware in a local Mathigon repo following the Mathigon methodology. The sidebar workbench has overview, course request form, courseware archive (persistent, restorable deletes) and live preview of the real rendered course.",
+        "zh": "基于 Mathigon 交互教科书方法论制作 STEM 互动课件：提需求 → agent 在本地 Mathigon 仓库创作课程 → 编译校验 → 存证入档。侧栏工作台含概览、发起制作、课件档案（删除可恢复）与真实课件预览。"
+      },
+      "repository": {
+        "url": "https://github.com/liangdabiao/dsh-course-studio"
+      },
+      "metadata": {
+        "category": "teaching",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "设计",
+          "视觉",
+          "media",
+          "vision"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.2",
+          "publishTimestamp": 1795241965,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/liangdabiao/dsh-course-studio",
+            "commit": "32cb0c5c55f63f81806cf066b002ceee646c271b"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-education",
+      "title": "863683348/dsh-plugin-education",
+      "description": {
+        "en": "Education toolkit for DSH agents: lesson-plan skeletons by grade band, quiz scaffolding and answer-key validation, analytic rubrics, Anki/markdown flashcards,…",
+        "zh": "为 DSH agent 提供教育工具包：按学段的教案骨架、测验题与答案校验、分析式评分量规、Anki/markdown 闪卡与可读性分级。"
+      },
+      "homepage": "https://awesome-dsh-plugin.com/p/863683348/dsh-plugin-education/",
+      "repository": {
+        "url": "https://github.com/863683348/dsh-plugin-education"
+      },
+      "metadata": {
+        "category": "teaching"
+      },
+      "versions": [
+        {
+          "version": "0.3.2",
+          "publishTimestamp": 1789094597,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {}
+        }
+      ]
+    },
+    {
+      "name": "dsh-craft-your-textbook",
+      "title": "dsh-craft-your-textbook",
+      "description": "造书工作台：把教材 PDF 加工成「AI 教学蓝本」的 6 阶段流水线（dsh 插件包）。主 AI 统筹跑流水线（亲自做或派小助手分头干），用户只做五类事：上传材料、确认探查结果、在关卡拍板、确认章节安排、抽查提意见。全程中文，无需技术知识。",
+      "homepage": "https://github.com/xx-hub/dsh-craft-your-textbook#readme",
+      "repository": {
+        "url": "https://github.com/xx-hub/dsh-craft-your-textbook"
+      },
+      "metadata": {
+        "category": "teaching",
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "deepseek-harness",
+          "plugin",
+          "textbook",
+          "教材",
+          "教育",
+          "AI教学",
+          "education",
+          "teaching",
+          "socratic",
+          "ai-education",
+          "workbook",
+          "courseware",
+          "知识",
+          "研究",
+          "research"
+        ]
+      },
+      "versions": [
+        {
+          "version": "2.0.2",
+          "publishTimestamp": 1794883408,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/xx-hub/dsh-craft-your-textbook",
+            "commit": "eb57e47ae599804179c3f950711ccb4c48b8ec05"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-zju-lecture-note",
+      "title": "dsh-zju-lecture-note",
+      "description": "浙大智云课堂回放讲义插件（DeepSeek Harness 原生插件）：以「语音字幕 + 本地课件」为主链路，写完讲义自动排版同名 PDF；可选启用投影 PPT 截图抓取、基于 Typst scholia 模板排版的填空式学习笔记与登录辅助工具；一键登录窗口让用户正常登录后把登录态加密保存到平台凭据库（Windows DPAPI / macOS 钥匙串 / Linux 密钥环，无可用凭据库时不落盘），不回显、不进入对话、不保存密码",
+      "homepage": "https://github.com/chenqianyu486-sys/dsh-zju-lecture-note#readme",
+      "repository": {
+        "url": "https://github.com/chenqianyu486-sys/dsh-zju-lecture-note"
+      },
+      "metadata": {
+        "category": "teaching",
+        "keywords": [
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "cordis",
+          "zju",
+          "lecture",
+          "transcript",
+          "zhejiang-university",
+          "mcp",
+          "agent-skill",
+          "privacy",
+          "知识",
+          "研究",
+          "research"
+        ]
+      },
+      "versions": [
+        {
+          "version": "2.2.18",
+          "publishTimestamp": 1796056681,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@yunmiao/studymate",
+      "title": {
+        "en": "StudyMate",
+        "zh": "StudyMate 学习搭档"
+      },
+      "description": {
+        "en": "An AI study partner for math and computer-science subjects: plan a route, then learn and practise one lesson at a time, with lesson pages rendered on demand in the reader.",
+        "zh": "面向数学与计算机科目的 AI 学习搭档：先定路线，再一节一节地讲与练，课件在阅读端按需渲染。"
+      },
+      "homepage": "https://github.com/Miaotofu01/Study-Mate#readme",
+      "repository": {
+        "url": "https://github.com/Miaotofu01/Study-Mate"
+      },
+      "metadata": {
+        "category": "learning",
+        "keywords": [
+          "dsh",
+          "deepseek-harness",
+          "studymate",
+          "learning",
+          "education",
+          "antigravity",
+          "codex",
+          "chatgpt",
+          "知识",
+          "研究",
+          "research",
+          "编辑推荐",
+          "精选",
+          "editor's picks"
+        ]
+      },
+      "versions": [
+        {
+          "version": "2.1.0",
+          "publishTimestamp": 1795621786,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "bloomtutor-dsh",
+      "title": {
+        "en": "BloomTutor",
+        "zh": "BloomTutor"
+      },
+      "description": {
+        "en": "A personal AI tutor based on Bloom's 2-sigma research: it writes a syllabus, teaches one adaptive lesson at a time, and shapes the next lesson from your notes and feedback.",
+        "zh": "基于 Bloom 2 Sigma 研究的 AI 私人导师：先给你出学习大纲，每次只讲一篇，下一篇按你的批注和反馈来调整。"
+      },
+      "homepage": "https://github.com/Li-Evan/BloomTutor/tree/main/integrations/deepseek-harness",
+      "repository": {
+        "url": "https://github.com/Li-Evan/BloomTutor"
+      },
+      "metadata": {
+        "category": "learning",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "agent-skills",
+          "ai-tutor",
+          "bloom-2-sigma",
+          "socratic-method",
+          "education",
+          "知识",
+          "研究",
+          "research"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1796217652,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Li-Evan/BloomTutor",
+            "commit": "f4b6601fa4e379cdce11ecdcb1ff35d396476d6e"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-quiz-tutorial",
+      "title": "xiaobin118/dsh-quiz-tutorial",
+      "description": {
+        "en": "A study surface for exam prep: 15–20-question decks generated from review context, hand-worked solutions, exact-set multi-select, an automatic mistake log,…",
+        "zh": "刷题场：根据会话，把复习内容变成 15–20 道题集，每道题配逐步手算解析，支持单选/多选、错题本、可折叠课程文件夹，以及表格与本地 Mermaid 图；用 `dsh-quiz` 出题，支持题集删除。你的复习老师。"
+      },
+      "homepage": "https://awesome-dsh-plugin.com/p/xiaobin118/dsh-quiz-tutorial/",
+      "repository": {
+        "url": "https://github.com/xiaobin118/dsh-quiz-tutorial"
+      },
+      "metadata": {
+        "category": "learning"
+      },
+      "versions": [
+        {
+          "version": "1.1.0",
+          "publishTimestamp": 1796096439,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {}
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-lookatstudy",
+      "title": "dsh-plugin-lookatstudy",
+      "description": "Turn any markdown, local folder, or GitHub learning repo into a guided course inside DeepSeek Harness: gated skill-tree progression, BKT mastery tracking, SM-2 spaced repetition.",
+      "homepage": "https://github.com/Kaiji-Z/dsh-plugin-lookatstudy#readme",
+      "repository": {
+        "url": "https://github.com/Kaiji-Z/dsh-plugin-lookatstudy"
+      },
+      "metadata": {
+        "category": "learning",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "learning",
+          "tutor",
+          "spaced-repetition",
+          "知识",
+          "研究",
+          "research"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.33.0",
+          "publishTimestamp": 1796392279,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-ai-courses",
+      "title": "aix-plugin/ai-courses#package",
+      "description": {
+        "en": "Turns a learning request and local materials into a structured, locally stored AI course with outline, lessons, diagrams and learning progress.",
+        "zh": "把学习诉求和手头资料变成结构化、纯本地的 AI 课程，含大纲、知识点内容、图表与学习进度。"
+      },
+      "homepage": "https://awesome-dsh-plugin.com/p/aix-plugin/ai-courses--package/",
+      "repository": {
+        "url": "https://github.com/aix-plugin/ai-courses",
+        "directory": "package"
+      },
+      "metadata": {
+        "category": "learning"
+      },
+      "versions": [
+        {
+          "version": "0.1.6",
+          "publishTimestamp": 1792415179,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2"
+          }
+        }
+      ]
+    }
+  ]
+}
